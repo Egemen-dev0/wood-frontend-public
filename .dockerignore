@@ -1,0 +1,12 @@
+node_modules
+dist
+.git
+.github
+.vscode
+.idea
+*.log
+.DS_Store
+README.md
+GEMINI.md
+sitemap.xml
+dump.rdb
